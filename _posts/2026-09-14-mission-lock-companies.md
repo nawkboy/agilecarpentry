@@ -46,7 +46,7 @@ The books and whitepaper in the reference section below cover each of these in g
 
 If you are an early-stage startup founder based in the United States and intend to seek venture capital investment, the legal templates available within the Incorruptible community are likely to be very useful to you. The templates are designed to be compatible with the National Venture Capital Association (NVCA) model legal documents. Assuming this aligns with your intentions, the Incorruptible/Virgil legal templates will allow you to create an appropriate PBC which puts mission-lock protections in place with minimal upfront cost, while safely deferring the more involved decisions until later.
 
-If you are founding a company with a more traditional growth model in mind, you are likely to benefit from the advice found in [Raise Capital on Your Own Terms](https://www.jennykassan.com/about-us/jennys-book/){:target="_blank"} by Jenny Kassan. You may still end up forming a Public Benefit Company, but the terms of your charter and bylaws might intentionally avoid some of the terms advocated by the NVCA legal documents.
+If you are founding a company with a more traditional growth model in mind, you are likely to benefit from the advice found in [Raise Capital on Your Own Terms](https://www.jennykassan.com/about-us/jennys-book/){:target="_blank"} by Jenny Kassan. You may still end up forming a Public Benefit Company, but the terms of your charter and bylaws might intentionally avoid some of the terms advocated by the NVCA.
 
 # Engineering Leadership Selection
 
